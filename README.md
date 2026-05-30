@@ -6,12 +6,12 @@ Projeto acadêmico de QA (Qualidade de Software) que automatiza testes E2E no **
 
 ## Tecnologias
 
-| Ferramenta | Versão |
-|-----------|--------|
-| Node.js | 18+ |
-| Cypress | 13.x |
-| @badeball/cypress-cucumber-preprocessor | 20.x |
-| @bahmutov/cypress-esbuild-preprocessor | 2.x |
+| Ferramenta                              | Versão |
+| --------------------------------------- | ------ |
+| Node.js                                 | 18+    |
+| Cypress                                 | 13.x   |
+| @badeball/cypress-cucumber-preprocessor | 20.x   |
+| @bahmutov/cypress-esbuild-preprocessor  | 2.x    |
 
 ---
 
@@ -45,17 +45,21 @@ cypress/
 ## Como Rodar
 
 **1. Instalar dependências**
+
 ```bash
 npm install
 ```
 
 **2. Abrir interface gráfica do Cypress**
+
 ```bash
 npx cypress open
 ```
+
 > Selecione **E2E Testing** → **Electron** → clique na feature desejada.
 
 **3. Rodar todos os testes via terminal (headless)**
+
 ```bash
 npx cypress run --spec "cypress/e2e/features/**/*.feature"
 ```
@@ -65,17 +69,20 @@ npx cypress run --spec "cypress/e2e/features/**/*.feature"
 ## Cenários de Teste
 
 ### navegacao.feature
+
 - Acessar a página inicial do portal
 - Navegar para a seção de Servidores
 - Navegar para a seção de Licitações
 
 ### buscaServidores.feature
+
 - Buscar servidor com nome válido
 - Buscar servidor com nome inexistente
 - Página de servidores carrega corretamente
 - Esquema do Cenário: buscar por diferentes nomes (MARIA, CARLOS, ANA)
 
 ### buscaLicitacoes.feature
+
 - Acessar a página de licitações
 - Página de licitações carrega com título correto
 - Buscar licitações por palavra-chave
@@ -87,19 +94,19 @@ npx cypress run --spec "cypress/e2e/features/**/*.feature"
 
 ### navegacao — 3/3 passando
 
-<!-- Insira aqui o print dos testes de navegação -->
+![alt text](img/navegacao.png)
 
 ---
 
 ### buscaServidores — 4/4 passando
 
-<!-- Insira aqui o print dos testes de busca de servidores -->
+![alt text](img/buscaServidores.png)
 
 ---
 
 ### buscaLicitacoes — 4/4 passando
 
-<!-- Insira aqui o print dos testes de busca de licitações -->
+![alt text](img/buscaLicitacoes.png)
 
 ---
 
