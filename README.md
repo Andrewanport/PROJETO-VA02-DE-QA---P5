@@ -2,6 +2,7 @@
 
 Projeto acadêmico de QA (Qualidade de Software) que automatiza testes E2E no **Portal da Transparência do Governo Federal** utilizando a abordagem BDD.
 
+## Breve Apresentação: https://youtu.be/ayhhtZDJ2D0
 ---
 
 ## Tecnologias
